@@ -19,7 +19,7 @@ import { LegalPage, SitemapPage } from './pages/LegalAndSitemapPage';
 
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <EnquiryProvider>
         <Layout>
           <Routes>
